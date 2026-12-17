@@ -2,16 +2,13 @@
   "product_id": "prod-halden-trail-2a67892f",
   "version": "v1",
   "language": "python",
-  "rationale": "Deterministic Python policy-engine fallback after LLM build attempts failed verify_holdout.",
-  "build_command": [
-    "/usr/bin/python3",
-    "-m",
-    "py_compile",
-    "src/app.py"
-  ],
+  "rationale": "Enforce refund and loan policies with correct handled/deferred statuses and idempotent tool calls.",
+  "build_command": null,
   "run_command": [
     "/usr/bin/python3",
-    "src/app.py"
+    "-u",
+    "main.py"
   ],
-  "protocol": "stdio_jsonrpc_v1"
+  "protocol": "stdio_jsonrpc_v1",
+  "test_language": "python"
 }
